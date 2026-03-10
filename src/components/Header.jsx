@@ -3,7 +3,7 @@ export default function Header(){
     return(
         <header>
             <div className={style.logo}>
-                eCom App
+                eComAZ
             </div>
             <nav className={style.nav}> <a href="#home">Home</a>
             <a href="#product">Product</a>
